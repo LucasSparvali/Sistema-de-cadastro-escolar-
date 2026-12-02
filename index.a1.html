@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Cadastro Escolar</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <div class="barra-aula">
+    <img src="imagens/logo-ceunsp.png" alt="CEUNSP">
+    <p>Desenvolvimento Front-End para Web<br>Aula 06 · Introdução ao JavaScript</p>
+  </div>
+
+  <h1>Sistema de Cadastro Escolar</h1>
+  <p class="subtitulo">Cadastro de alunos</p>
+
+  <div class="colunas">
+
+    <!-- COLUNA 1: cadastrar aluno -->
+    <div class="cartao">
+      <h2>1. Cadastrar aluno</h2>
+
+      <form id="form-cadastro">
+
+        <label for="nome-aluno">Nome do aluno</label>
+        <input type="text" id="nome-aluno" placeholder="Ex.: Vítor Ribeiro">
+
+        <label for="turma">Turma</label>
+        <select id="turma">
+          <option value="1º Ano">1º Ano</option>
+          <option value="2º Ano">2º Ano</option>
+          <option value="3º Ano">3º Ano</option>
+          <option value="4º Ano">4º Ano</option>
+          <option value="5º Ano">5º Ano</option>
+        </select>
+
+        <label for="nome-dono">Nome do responsável</label>
+        <input type="text" id="nome-dono" placeholder="Ex.: Lucas Sparvali">
+
+        <label for="telefone">Telefone do responsável</label>
+        <input type="text" id="telefone" placeholder="Ex.: (11) 99999-9999">
+
+        <button type="submit">Cadastrar aluno</button>
+      </form>
+
+      <p id="aviso" class="aviso"></p>
+    </div>
+
+    <!-- COLUNA 2: consultar alunos -->
+    <div class="cartao">
+      <h2>2. Consultar alunos</h2>
+
+      <label for="busca">Buscar pelo nome do aluno ou responsável</label>
+      <input type="text" id="busca" placeholder="Digite para filtrar...">
+
+      <ul id="lista" class="lista"></ul>
+
+      <button type="button" id="apagar-tudo" class="botao-claro">
+        Apagar todos os cadastros
+      </button>
+    </div>
+
+    <!-- COLUNA 3: ficha do aluno -->
+    <div class="cartao" id="ficha" hidden>
+
+      <h2>3. Ficha de <span id="ficha-nome"></span></h2>
+
+      <p><b>Turma:</b> <span id="ficha-turma"></span></p>
+      <p><b>Responsável:</b> <span id="ficha-dono"></span></p>
+      <p><b>Telefone:</b> <span id="ficha-telefone"></span></p>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
